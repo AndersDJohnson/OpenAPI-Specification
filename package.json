@@ -6,7 +6,7 @@
   "dependencies": {},
   "devDependencies": {
     "chai": "^3.5.0",
-    "glob": "^7.0.0",
+    "glob": "^15.0.9",
     "gulp": "~3.8.x",
     "gulp-ext-replace": "^0.1.0",
     "gulp-jsonlint": "0.0.3",
